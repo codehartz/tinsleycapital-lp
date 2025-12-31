@@ -1,0 +1,149 @@
+# =========================
+# Operating System Files
+# =========================
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.AppleDouble
+.LSOverride
+Icon?
+.fseventsd
+.TemporaryItems
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# =========================
+# Environment Files
+# =========================
+.env
+.env.*
+.env.local
+.env.*.local
+!.env.example
+*.pem
+*.key
+
+# =========================
+# Editor & IDE Files
+# =========================
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# JetBrains IDEs (PhpStorm, WebStorm, etc.)
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*.swn
+*~
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# =========================
+# Logs & Debug
+# =========================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+
+# =========================
+# Dependencies & Build
+# =========================
+node_modules/
+vendor/
+bower_components/
+jspm_packages/
+
+# Build outputs
+dist/
+build/
+.tmp/
+.cache/
+.parcel-cache/
+
+# =========================
+# Server & Deployment
+# =========================
+
+# Laravel Forge
+.forge/
+
+# Nginx
+*.nginx.conf.bak
+
+# SSL certificates (if stored locally)
+ssl/
+certs/
+
+# =========================
+# Misc
+# =========================
+
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+
+# Compressed files (usually not needed in repo)
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Temporary files
+*.tmp
+*.temp
+.tmp/
+temp/
+
+# Cursor IDE
+.cursor/
+
